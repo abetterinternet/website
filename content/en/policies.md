@@ -18,3 +18,7 @@ slug: policies
 ## Trademark Policy
 
 * [Trademark Policy](/trademarks/)
+
+## Gift Acceptance Policy
+
+* [Gift Acceptance Policy](/gift-acceptance-policy/)
